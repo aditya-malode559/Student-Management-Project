@@ -1,0 +1,5 @@
+# Student Management Project
+
+This is my first Linux and git project.
+
+It contain student and teacher information files.

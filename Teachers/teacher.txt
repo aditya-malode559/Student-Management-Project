@@ -1,0 +1,3 @@
+Teacher Name: Computer Science Teacher
+Subject: Computer Science
+Department: Bsc Computer Science
