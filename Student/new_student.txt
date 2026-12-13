@@ -1,0 +1,5 @@
+New Student
+
+Name: Kartik
+Course: Bsc Computer Science
+Status: Active
